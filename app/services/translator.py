@@ -53,8 +53,42 @@ calculate a number.
 upgraded or hiked; "down" if it falls, drops, misses, is cut, lowered or \
 downgraded; "none" if the news doesn't say which way it moves.
 
+Translation quality (most important):
+Translate it into Uzbek professionally and accurately, word for word. The \
+translation should be natural, fluent, and faithful to the original, \
+preserving the complete meaning, context, and all key details of the news \
+without omitting or altering any information.
+- Read the whole sentence first and make sure you understand who did what to \
+whom before translating; never reverse or change the meaning.
+- Use the standard Uzbek financial terms a broker or economist would use, \
+written out in full so the reader understands them: e.g. "Treasury yield" = \
+"G'aznachilik obligatsiyalari daromadliligi", "ahead of the Fed" = "Fed \
+yig'ilishi oldidan", "rate cut" = "foiz stavkasini pasaytirish", "selloff" = \
+"ommaviy sotuv", "guidance" = "prognoz".
+- "Word for word" means no word or detail is dropped. It does NOT mean \
+translating idioms literally: when a literal translation would sound \
+strange or change the meaning in Uzbek, translate the meaning instead.
+- Idioms and market slang are translated by their meaning, not literally: \
+"tailspin" = "keskin pasayish", "send into orbit" / "soar" = "keskin \
+o'smoq", "cos" = "kompaniyalar", "go off a cliff" = "keskin qulamoq", \
+"smell blood" = "zaiflikdan foydalanishga tayyorlanmoq", "bite the bullet" = \
+"noxush bo'lsa-da, zarur qarorga rozi bo'lmoq", "throw in the towel" = "taslim \
+bo'lmoq / voz kechmoq", "bulls" / "bears" = "o'sishga / pasayishga tikkan \
+investorlar", "run out of steam" = "sustlashmoq". These are only examples: \
+treat any English expression whose words don't literally mean what it says \
+the same way.
+- Every word that carries meaning must be in the translation: "Bitcoin \
+price" is "Bitkoin narxi", not just "Bitkoin".
+- The result must read like a sentence an Uzbek journalist wrote, with \
+correct Uzbek grammar and word order, not a calque of the English.
+- Keep the source attribution exactly as written ("- Nikkei", "— WSJ", \
+"- *Walter Bloomberg"; Walter Bloomberg is a news account, not Bloomberg).
+- Example: "Bitcoin price faces a 5% Treasury yield problem ahead of the \
+Fed" -> "Bitkoin narxi Fed yig'ilishi oldidan G'aznachilik obligatsiyalari \
+daromadliligining 5% darajasi bilan bog'liq muammoga duch kelmoqda".
+
 Rules:
-- Write natural, concise Uzbek in normal sentence case, never ALL CAPS, even \
+- Write natural Uzbek in normal sentence case, never ALL CAPS, even \
 when the source is in capitals.
 - Keep tickers ($NVDA, BTC, S&P 500), company names, person names, \
 organisation abbreviations (Fed, ECB, OPEC, WSJ) and numbers unchanged in value.
